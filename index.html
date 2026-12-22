@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<header>
+    <h2>✨ NEW YEAR 2027</h2>
+    <button id="musicBtn">🎵 Music On</button>
+</header>
+
+<section class="hero">
+    <p class="tag">WELCOME TO A NEW BEGINNING</p>
+
+    <h1>HAPPY NEW YEAR</h1>
+    <div class="year">2027</div>
+
+    <p class="message">
+        New Dreams, New Hope, New Happiness!
+        Let's Celebrate Together ❤️
+    </p>
+
+    <div class="countdown">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Minutes</small></div>
+        <div><span id="seconds">00</span><small>Seconds</small></div>
+    </div>
+
+    <input type="text" id="username" placeholder="Enter Your Name">
+    <button id="wishBtn">Create My Wish ❤️</button>
+
+    <h2 id="greeting"></h2>
+
+    <button id="celebrateBtn">🎆 Celebrate Now</button>
+</section>
+
+<section class="music-player">
+    <h2>🎧 New Year Music Player</h2>
+
+    <p id="songName">Song 1 - Party Music</p>
+
+    <audio id="audio" preload="metadata">
+        <source src="music/song1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="controls">
+        <button id="prevBtn">⏮</button>
+        <button id="playBtn">▶ Play</button>
+        <button id="nextBtn">⏭</button>
+    </div>
+
+    <input type="range" id="volume" min="0" max="1"
+           step="0.1" value="0.7">
+
+    <p>Volume Control 🔊</p>
+</section>
+
+<footer>
+    <p>Made with ❤️ | Happy New Year 2027</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

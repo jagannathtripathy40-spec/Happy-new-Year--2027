@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle, #29204e, #080817);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+header h2 {
+    color: #ffd36b;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #ffae00, #ffe18b);
+    font-weight: bold;
+}
+
+.hero, .music-player, footer {
+    position: relative;
+    z-index: 2;
+}
+
+.hero {
+    padding: 65px 15px;
+}
+
+.tag {
+    color: #ffd36b;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 60px);
+}
+
+.year {
+    font-size: clamp(90px, 18vw, 180px);
+    font-weight: 900;
+    background: linear-gradient(#fff, #ffb300, #e66c00);
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    to {
+        filter: drop-shadow(0 0 25px orange);
+    }
+}
+
+.message {
+    color: #ddd;
+    margin: 20px;
+    line-height: 1.7;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 35px 0;
+}
+
+.countdown div {
+    background: #ffffff15;
+    border: 1px solid #ffc857;
+    border-radius: 12px;
+    padding: 15px;
+    width: 90px;
+}
+
+.countdown span {
+    display: block;
+    color: #ffd36b;
+    font-size: 30px;
+}
+
+.countdown small {
+    color: white;
+}
+
+input[type="text"] {
+    padding: 13px;
+    border-radius: 25px;
+    border: 1px solid orange;
+    background: #ffffff15;
+    color: white;
+    margin: 10px;
+}
+
+#greeting {
+    color: #ffd36b;
+    margin: 20px;
+}
+
+#celebrateBtn {
+    margin-top: 15px;
+}
+
+.music-player {
+    max-width: 400px;
+    margin: 20px auto 50px;
+    padding: 30px;
+    background: #ffffff12;
+    border: 1px solid #ffc857;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.music-player h2 {
+    color: #ffd36b;
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+#volume {
+    width: 80%;
+    accent-color: orange;
+    margin: 15px;
+}
+
+footer {
+    padding: 25px;
+    color: #bbb;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 20px 4%;
+    }
+
+    header h2 {
+        font-size: 17px;
+    }
+
+    .hero {
+        padding-top: 45px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .countdown div {
+        width: 72px;
+        padding: 12px 5px;
+    }
+}
